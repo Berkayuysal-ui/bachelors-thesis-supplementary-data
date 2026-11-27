@@ -2,9 +2,11 @@
 
 Supplementary data, analysis code, QC, images, and tutorials for the bachelor’s thesis project at ZMBP, University of Tübingen. The project includes semi-automated image quantification for *N. benthamiana*.
 
+**Open the live website:** [Thesis data archive](https://berkayuysal-ui.github.io/bachelors-thesis-supplementary-data/)
+
 ## Website
 
-The repository root is served as a static website through GitHub Pages. Enable Pages for the `main` branch and `/ (root)` after the first push. The site contains guides for Arabidopsis manual cell-death scoring and semi-automated *N. benthamiana* quantification, plus a page listing every ZIP download.
+The repository root is served as a static website through GitHub Pages. The site contains guides for Arabidopsis manual cell-death scoring and semi-automated *N. benthamiana* quantification, plus a page listing every ZIP download.
 
 ## Release downloads
 
