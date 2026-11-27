@@ -1,10 +1,10 @@
-# Bachelor's Thesis Supplementary Data
+# bachelors-thesis-supplementary-data
 
-Public supplementary archive and documentation website for the bachelor’s thesis project at ZMBP, University of Tübingen.
+Supplementary data, analysis code, QC, images, and tutorials for the bachelor’s thesis project at ZMBP, University of Tübingen. The project includes semi-automated image quantification for *N. benthamiana*.
 
 ## Website
 
-The repository root is served as a static website through GitHub Pages. Enable Pages for the `main` branch and `/ (root)` after the first push. The website contains guides for the Arabidopsis manual cell-death scoring and semi-automated *N. benthamiana* quantification, plus one page listing every ZIP download.
+The repository root is served as a static website through GitHub Pages. Enable Pages for the `main` branch and `/ (root)` after the first push. The site contains guides for Arabidopsis manual cell-death scoring and semi-automated *N. benthamiana* quantification, plus a page listing every ZIP download.
 
 ## Release downloads
 
@@ -21,4 +21,3 @@ Each website button points to the matching file in the latest release. Preserve 
 ## Access and reuse
 
 The files are freely accessible and downloadable. No separate reuse license has been assigned.
-
