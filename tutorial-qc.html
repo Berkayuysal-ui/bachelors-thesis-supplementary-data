@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QC guide | Thesis data archive</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">Z</span><span>ZMBP · Thesis data archive</span></a><nav aria-label="Main sections" class="section-tabs"><a href="arabidopsis.html">Arabidopsis cell death</a><a class="active" href="quantification/index.html">Semi-automated · <i>N. benthamiana</i></a><a href="index.html#other-files">Other files</a></nav></header>
+  <main class="guide-page">
+    <a class="back-link" href="index.html">← Back to the archive</a>
+    <p class="eyebrow">GUIDE 01 · QUALITY CONTROL</p>
+    <h1>Review the <i>N. benthamiana</i> image QC</h1>
+    <p class="lead">This QC guide applies to the semi-automatically quantified transient-expression images from <i>N. benthamiana</i>. Check that the right image files were paired, ROIs cover the intended infiltrations, masks classify tissue sensibly, and exclusions are documented before interpreting the numerical summaries.</p>
+    <figure class="wide-figure"><img src="quantification/screenshots/02-real-qc-overlay-example.png" alt="QC overlay showing ROI placement on a white-light image and matching UV image"><figcaption>Example QC overlay from the supplied image-quantification archive. Compare the ROI locations between the marker and UV views.</figcaption></figure>
+    <ol class="steps">
+      <li><span class="step-index">01</span><div><h2>Confirm which run you are checking</h2><p>In the ZIP, open <code>supplementary/results/</code> and <code>supplementary/qc/</code>. The subfolder name identifies the acquisition run. Open its <code>Run.json</code> and <code>Image_Metadata.csv</code>; check the run name, image names, dimensions and analysis settings before comparing numbers.</p><p>The archive has seven analysis runs. Keep each run separate unless the statistical method explicitly combines them.</p></div></li>
+      <li><span class="step-index">02</span><div><h2>Check the paired source images</h2><p>For one acquisition at a time, compare its white-light marker image with its UV image. They should show the same leaf and orientation. Check for a wrong pair, missing channel, crop or shift. The manifest records the filenames and checksums of the supplied source images.</p></div></li>
+      <li><span class="step-index">03</span><div><h2>Check every ROI overlay</h2><p>Open the matching file in <code>supplementary/qc/&lt;run&gt;/</code>. Confirm that each coloured circle is centred on the intended infiltration site in the marker view and lands on the same place in the UV view. Confirm the background circle is on uninfiltrated, undamaged leaf tissue.</p><p>Look closely at circles near the leaf edge, veins, punctures or other infiltrations. If a site is missing, misplaced or overlaps another one, correct it in the review page and export a new approval before measuring.</p></div></li>
+      <li><span class="step-index">04</span><div><h2>Read ROI warnings and exclusions</h2><p>In <code>ROI_QC.csv</code>, locate the image and ROI. Review its coordinates, geometry warning, circle type and exclusion status. A warning is a prompt to inspect the image; it is not automatically proof that the ROI is wrong or right. Confirm that excluded or removed sites are explained by the image or review notes.</p></div></li>
+      <li><span class="step-index">05</span><div><h2>Inspect the ilastik mask</h2><p>Compare the mask with the original 16-bit UV image. For this workflow, the class values are background (1), healthy leaf (2), cell-death-associated tissue (3) and artefact (4). Check that bright signal is not automatically classified as artefact, and that punctures, veins, leaf edges and saturated regions are treated consistently.</p><p class="callout">A mask is a measurement aid, not a biological interpretation by itself. Review it visually before accepting area values.</p><p>For instructions on opening the supplied classifier project and exporting label images, see the <a href="quantification/ilastik.html">ilastik guide</a>.</p></div></li>
+      <li><span class="step-index">06</span><div><h2>Check that the measurements make sense</h2><p><code>Background.csv</code> records background measurements. <code>ROI_Intensity.csv</code> contains UV fluorescence measurements; columns marked as background-corrected subtract the background estimate. <code>ilastik_Areas.csv</code> contains classified tissue areas when masks were included. Check that the expected image and ROI rows are present and that values are not missing unexpectedly.</p><p>Full-circle columns and columns ending in <code>_excluding_puncture</code> are different calculations. The latter omit the inner area for double-circle measurements; keep these results distinct when reporting them.</p></div></li>
+      <li><span class="step-index">07</span><div><h2>Check summaries against the individual values</h2><p><code>Group_Statistics.csv</code> and the generated <code>Bar_*.png</code> plots summarize the exported leaf values. The plots are descriptive. They do not by themselves show statistical significance, and leaf values are not automatically independent plants.</p><p>For the thesis statistics, use the plant/acquisition mapping and the separate <a href="statistics.html">statistical-analysis guide</a> to see which unit entered each test.</p></div></li>
+      <li><span class="step-index">08</span><div><h2>Keep a reproducible record</h2><p>Keep the original images and masks, the review folder, the final approval JSON, the export folder and its <code>Run.json</code>. If you correct an ROI or mask, save a new export rather than silently replacing the previous result.</p></div></li>
+    </ol>
+    <section class="guide-end"><h2>Files to look for</h2><p><code>ROI_QC.csv</code> · <code>Leaf_Assignments.csv</code> · <code>Image_Metadata.csv</code> · <code>Background.csv</code> · <code>ROI_Intensity.csv</code> · <code>ilastik_Areas.csv</code> · <code>Run.json</code> · run-specific overlay images.</p><a class="button" href="quantification/index.html">Go to the Benthiana archive</a> <a class="button button-outline-dark" href="quantification/tutorial.html">Read the program tutorial</a></section>
+  </main>
+  <footer class="site-footer"><span>ZMBP · University of Tübingen · Free access and download · Last updated 27 November 2026</span><a href="index.html">Archive home ↑</a></footer>
+</body>
+</html>
+
+
+
