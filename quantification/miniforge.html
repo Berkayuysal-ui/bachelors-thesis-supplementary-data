@@ -2,7 +2,7 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Set up Python with Miniforge | Thesis data archive</title><link rel="stylesheet" href="../assets/site.css"></head>
 <body>
-  <header class="site-header"><a class="brand" href="../index.html"><span class="brand-mark">Z</span><span>ZMBP · Thesis data archive</span></a><nav><a href="index.html">Quantification</a><a href="installation.html">Setup choices</a><a href="tutorial.html">Workflow</a></nav></header>
+  <header class="site-header"><a class="brand" href="../index.html"><span>Thesis data archive</span></a><nav><a href="index.html">Quantification</a><a href="installation.html">Setup choices</a><a href="tutorial.html">Workflow</a></nav></header>
   <main class="guide-page"><a class="back-link" href="installation.html">← Back to setup choices</a><p class="eyebrow">PYTHON SETUP · MINIFORGE</p><h1>Set up the workflow with Miniforge</h1><p class="lead">Miniforge installs conda, which creates a separate Python space for this program. Follow these steps once; the same environment can be reused each time you run the workflow.</p>
     <ol class="steps">
       <li><span class="step-index">01</span><div><h2>Install Miniforge</h2><p>Open the official <a href="https://conda-forge.org/download/">Miniforge download page</a> and download the Windows installer that matches your computer (most current Windows computers use 64-bit x86).</p><p>Open the downloaded installer. Choose the option to install for your own Windows account and keep the suggested settings. When installation finishes, open <b>Miniforge Prompt</b> from the Windows Start menu.</p><p class="callout">Use the Miniforge Prompt from the Start menu. Do not add Miniforge to the Windows PATH manually.</p></div></li>
@@ -16,6 +16,7 @@
     <section class="guide-end"><h2>If something goes wrong</h2><ul><li><b>“conda is not recognized”</b>: close the window and open Miniforge Prompt from Start.</li><li><b>“requirements.txt not found”</b>: you are not in the extracted archive folder; repeat Step 3.</li><li><b>Environment already exists</b>: type <code>conda activate uv-quantification</code> and continue.</li><li><b>A package is missing</b>: activate the environment, return to the archive folder, and repeat <code>python -m pip install -r requirements.txt</code>.</li></ul><p>For official Windows prompt guidance, see the <a href="https://docs.conda.io/projects/conda/en/stable/user-guide/install/windows.html">conda Windows installation guide</a>.</p><a class="button" href="tutorial.html">Continue to the program tutorial</a> <a class="button button-outline-dark" href="anaconda-prompt.html">Use Anaconda Prompt instead</a></section>
   </main><footer class="site-footer"><span>ZMBP · University of Tübingen · Free access and download · Last updated 27 November 2026</span><a href="../index.html">Archive home ↑</a></footer>
 </body></html>
+
 
 
 
