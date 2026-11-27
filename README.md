@@ -1,6 +1,6 @@
 # bachelors-thesis-supplementary-data
 
-Supplementary data, analysis code, QC, images, and tutorials for the bachelor’s thesis project at ZMBP, University of Tübingen. The project includes semi-automated image quantification for *N. benthamiana*.
+Supplementary data, analysis code, QC, images, and tutorials for the bachelor’s thesis project at the University of Tübingen. The project includes semi-automated image quantification for *N. benthamiana*.
 
 **Open the live website:** [Thesis data archive](https://berkayuysal-ui.github.io/bachelors-thesis-supplementary-data/)
 
@@ -23,3 +23,4 @@ Each website button points to the matching file in the latest release. Preserve 
 ## Access and reuse
 
 The files are freely accessible and downloadable. No separate reuse license has been assigned.
+
