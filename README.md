@@ -6,19 +6,20 @@ Supplementary data, analysis code, QC, images, and tutorials for the bachelor’
 
 ## Website
 
-The repository root is served as a static website through GitHub Pages. The site contains guides for Arabidopsis manual cell-death scoring and semi-automated *N. benthamiana* quantification, plus a page listing every ZIP download.
+The repository root is served as a static website through GitHub Pages. The site contains guides for Arabidopsis manual cell-death scoring and semi-automated *N. benthamiana* quantification, plus a page listing the supplementary downloads.
 
-## Release downloads
+## Supplementary downloads
 
-The ZIP packages are attached to the latest GitHub Release instead of being committed to the source repository. This keeps the website source small while preserving direct download buttons. The first release should include these exact asset filenames:
+The updated statistics archive and completed AI-use declaration are served directly from the `files/` folder. The larger image, sequencing and gel archives remain attached to the latest GitHub Release. The website buttons point to the matching file locations.
 
-- `01_Statistics_and_Statistical_QC.zip` — statistical scripts, inputs, outputs and QC.
+- `files/01_Statistics_and_Statistical_QC.zip` — statistical scripts, inputs, outputs, QC and the one-command reproduction runner.
 - `02_Semi_Automated_Image_Quantification_and_QC.zip` — semi-automated *N. benthamiana* program, ilastik project, source images, masks, results and QC.
 - `03_Arabidopsis_Cell_Death_Image_Data.zip` — Arabidopsis images from both infection repeats.
 - `04_Sanger_Sequencing_Figures.zip` — Sanger sequencing figures.
 - `05_BB45_Colony_PCR_Gel_Images.zip` — BB45 colony-PCR and SDM gel figures.
+- `files/06_AI_Use_Declaration.pdf` — completed declaration of generative AI use.
 
-Each website button points to the matching file in the latest release. Preserve these filenames when adding release assets.
+Archive 02 contains the trained ilastik classifier `N_benthamiana_CellDeath_TrainedClassifier_v2_2.ilp`. The website links use this descriptive filename in the tutorial.
 
 ## Access and reuse
 
